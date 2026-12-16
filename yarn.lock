@@ -198,10 +198,10 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.12.tgz#afefe785949f16ac4cdd1e695935a321572dd56a"
   integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
-"@google/design.md@0.4.0":
-  version "0.4.0"
-  resolved "https://registry.yarnpkg.com/@google/design.md/-/design.md-0.4.0.tgz#bfd95a4ead704e62c8e37221a040652709362ff4"
-  integrity sha512-7aNIv6hslxIZ9igXq1abbVu+ue/ft/oFMUrAuhzpVFijGr9v+l0CkkCBQsHozucNiZHIBS43XC6l8gYDZRys9Q==
+"@google/design.md@0.5.0":
+  version "0.5.0"
+  resolved "https://registry.yarnpkg.com/@google/design.md/-/design.md-0.5.0.tgz#452ad90d020b2c03132a85c801549074faba1268"
+  integrity sha512-h3cDO8dwNDVOV77lS9yV2MdQZhih42wR/u6w++ZztVuiSlRpFQUKdwamSbIfT2OldoimO+IyMxVKcDeEba5K0g==
   dependencies:
     citty "^0.1.6"
     remark-frontmatter "^5.0.0"
@@ -211,7 +211,7 @@
     unified "^11.0.5"
     unist-util-visit "^5.1.0"
     yaml "^2.7.1"
-    zod "^3.24.0"
+    zod "^4.6.7"
 
 "@hotwired/stimulus@^3.2.2":
   version "3.2.2"
@@ -1631,10 +1631,10 @@ yaml@^2.7.1:
   resolved "https://registry.yarnpkg.com/yaml/-/yaml-2.9.0.tgz#78274afd93598a1dfdd6130df6a566defcbf9aa4"
   integrity sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA==
 
-zod@^3.24.0:
-  version "3.25.76"
-  resolved "https://registry.yarnpkg.com/zod/-/zod-3.25.76.tgz#26841c3f6fd22a6a2760e7ccb719179768471e34"
-  integrity sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==
+zod@^4.6.7:
+  version "4.6.7"
+  resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
+  integrity sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==
 
 zwitch@^2.0.0:
   version "2.0.4"
